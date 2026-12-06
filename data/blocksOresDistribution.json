@@ -1,0 +1,336 @@
+{
+  "Dirt": {
+    "id" : "minecraft:dirt",
+    "distributions": [
+      {
+        "vein_size": 33,
+        "veins_per_chunk": 7.0,
+        "height_min": 0,
+        "height_max": 160,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Gravel": {
+    "id" : "minecraft:gravel",
+    "distributions": [
+      {
+        "vein_size": 33,
+        "veins_per_chunk": 14.0,
+        "height_min": -64,
+        "height_max": 320,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Clay": {
+    "id" : "minecraft:clay",
+    "distributions": [
+      {
+        "vein_size": 33,
+        "veins_per_chunk": 20.0,
+        "height_min": -64,
+        "height_max": 256,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0,
+        "biomes":"lush_caves"
+      }
+    ]
+  },
+  "Andesite": {
+    "id" : "minecraft:andesite",
+    "distributions": [
+      {
+        "vein_size": 64,
+        "veins_per_chunk": 2.0,
+        "height_min": 0,
+        "height_max": 60,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 64,
+        "veins_per_chunk": 1.66,
+        "height_min": 64,
+        "height_max": 128,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Diorite": {
+    "id" : "minecraft:diorite",
+    "distributions": [
+      {
+        "vein_size": 64,
+        "veins_per_chunk": 2.0,
+        "height_min": 0,
+        "height_max": 60,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 64,
+        "veins_per_chunk": 1.66,
+        "height_min": 64,
+        "height_max": 128,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Granite": {
+    "id" : "minecraft:granite",
+    "distributions": [
+      {
+        "vein_size": 64,
+        "veins_per_chunk": 2.0,
+        "height_min": 0,
+        "height_max": 60,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 64,
+        "veins_per_chunk": 1.66,
+        "height_min": 64,
+        "height_max": 128,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Tuff": {
+    "id" : "minecraft:tuff",
+    "distributions": [
+      {
+        "vein_size": 64,
+        "veins_per_chunk": 2.0,
+        "height_min": -64,
+        "height_max": 0,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Infested Stone": {
+    "id" : "minecraft:infested_stone",
+    "id_deepslate" : "minecraft:infested_deepslate",
+    "distributions": [
+      {
+        "vein_size": 9,
+        "veins_per_chunk": 14.0,
+        "height_min": -64,
+        "height_max": 63,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0,
+        "biomes":"mountain*"
+      }
+    ]
+  },
+  "Coal Ore": {
+    "id" : "minecraft:coal_ore",
+    "id_deepslate" : "minecraft:deepslate_coal_ore",
+    "distributions": [
+      {
+        "vein_size": 17,
+        "veins_per_chunk": 20.0,
+        "height_min": 0,
+        "height_max": 192,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.5
+      },
+      {
+        "vein_size": 17,
+        "veins_per_chunk": 30.0,
+        "height_min": 136,
+        "height_max": 320,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Iron Ore": {
+    "id" : "minecraft:iron_ore",
+    "id_deepslate" : "minecraft:deepslate_iron_ore",
+    "distributions": [
+      {
+        "vein_size": 4,
+        "veins_per_chunk": 10.0,
+        "height_min": -64,
+        "height_max": 72,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 9,
+        "veins_per_chunk": 10.0,
+        "height_min": -24,
+        "height_max": 56,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 9,
+        "veins_per_chunk": 90.0,
+        "height_min": 80,
+        "height_max": 384,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Copper Ore": {
+    "id" : "minecraft:copper_ore",
+    "id_deepslate" : "minecraft:deepslate_copper_ore",
+    "distributions": [
+      {
+        "vein_size": 10,
+        "veins_per_chunk": 16.0,
+        "height_min": -16,
+        "height_max": 112,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 20,
+        "veins_per_chunk": 16.0,
+        "height_min": -16,
+        "height_max": 112,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.0,
+        "biomes":"dripstone_caves"
+      }
+    ]
+  },
+  "Redstone Ore": {
+    "id" : "minecraft:redstone_ore",
+    "id_deepslate" : "minecraft:deepslate_redstone_ore",
+    "distributions": [
+      {
+        "vein_size": 8,
+        "veins_per_chunk": 4.0,
+        "height_min": -64,
+        "height_max": 15,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 8,
+        "veins_per_chunk": 8.0,
+        "height_min": -64,
+        "height_max": -32,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.0
+      }
+    ]
+  },
+  "Lapis Lazuli Ore": {
+    "id" : "minecraft:lapis_ore",
+    "id_deepslate" : "minecraft:deepslate_lapis_ore",
+    "distributions": [
+      {
+        "vein_size": 7,
+        "veins_per_chunk": 2.0,
+        "height_min": -32,
+        "height_max": 32,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.0
+      },
+      {
+        "vein_size": 7,
+        "veins_per_chunk": 4.0,
+        "height_min": -64,
+        "height_max": 64,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 1.0
+      }
+    ]
+  },
+  "Gold Ore": {
+    "id" : "minecraft:gold_ore",
+    "id_deepslate" : "minecraft:deepslate_gold_ore",
+    "distributions": [
+      {
+        "vein_size": 9,
+        "veins_per_chunk": 4.0,
+        "height_min": -64,
+        "height_max": 32,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.5
+      },
+      {
+        "vein_size": 9,
+        "veins_per_chunk": 0.5,
+        "height_min": -64,
+        "height_max": -48,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.5
+      },
+      {
+        "vein_size": 9,
+        "veins_per_chunk": 50.0,
+        "height_min": 32,
+        "height_max": 256,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.0,
+        "biomes":"badlands*"
+      }
+    ]
+  },
+  "Diamond Ore": {
+    "id" : "minecraft:diamond_ore",
+    "id_deepslate" : "minecraft:deepslate_diamond_ore",
+    "distributions": [
+      {
+        "vein_size": 4,
+        "veins_per_chunk": 7.0,
+        "height_min": -64,
+        "height_max": 16,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.5
+      },
+      {
+        "vein_size": 8,
+        "veins_per_chunk": 4.0,
+        "height_min": -64,
+        "height_max": 16,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 1
+      },      
+      {
+        "vein_size": 12,
+        "veins_per_chunk": 0.111,
+        "height_min": -64,
+        "height_max": 16,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.7
+      },   
+      {
+        "vein_size": 8,
+        "veins_per_chunk": 2.0,
+        "height_min": -64,
+        "height_max": -4,
+        "distribution": "uniform",
+        "discard_chance_on_air_exposure": 0.5
+      }
+    ]
+  },
+  "Emerald Ore": {
+    "id" : "minecraft:emerald_ore",
+    "id_deepslate" : "minecraft:deepslate_emerald_ore",
+    "distributions": [
+      {
+        "vein_size": 3,
+        "veins_per_chunk": 100.0,
+        "height_min": -16,
+        "height_max": 480,
+        "distribution": "triangular",
+        "discard_chance_on_air_exposure": 0.0,
+        "biomes":"mountain*"
+      }
+    ]
+  }
+}

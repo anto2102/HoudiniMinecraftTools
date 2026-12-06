@@ -1,0 +1,32 @@
+{
+    "minecraft:beacon":{"light":15},
+    "minecraft:glowstone":{"light":15},
+    "minecraft:jack_o_lantern":{"light":15},
+    "minecraft:sea_lantern":{"light":15},
+    "minecraft:shroomlight":{"light":15},
+
+    "minecraft:ochre_froglight":{"light":15},
+    "minecraft:pearlescent_froglight":{"light":15},
+    "minecraft:verdant_froglight":{"light":15},
+
+    "minecraft:furnace":{"light":{"lit=true":13}},
+    "minecraft:blast_furnace":{"light":{"lit=true":13}},
+    "minecraft:smoker":{"light":{"lit=true":13}},
+
+    "minecraft:copper_bulb":{"light":{"lit=true":15}},
+    "minecraft:waxed_copper_bulb":{"light":{"lit=true":15}},
+    "minecraft:exposed_copper_bulb":{"light":{"lit=true":12}},
+    "minecraft:waxed_exposed_copper_bulb":{"light":{"lit=true":12}},
+    "minecraft:weathered_copper_bulb":{"light":{"lit=true":8}},
+    "minecraft:waxed_weathered_copper_bulb":{"light":{"lit=true":8}},
+    "minecraft:oxidized_copper_bulb":{"light":{"lit=true":4}},
+    "minecraft:waxed_oxidized_copper_bulb":{"light":{"lit=true":4}},
+
+    "minecraft:redstone_lamp":{"light":{"lit=true":15}},
+    "minecraft:redstone_ore":{"light":{"lit=true":9}},
+
+    "minecraft:respawn_anchor":{"light":{"charges=1":3, "charges=2":7, "charges=3":11, "charges=4":15}},
+    "minecraft:crying_obsidian":{"light":10},
+    "minecraft:sculk_catalyst":{"light":6},
+    "minecraft:magma_block":{"light":3}
+}

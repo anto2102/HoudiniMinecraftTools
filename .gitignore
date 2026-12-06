@@ -1,0 +1,6 @@
+/_dev
+/backup
+/otls/backup
+/texturepacks/*
+!/texturepacks/README.md
+/schematics

@@ -1,0 +1,33 @@
+{
+    "facing" :
+    {
+        "north":
+        {
+            "-90" : "west",
+            "0" : "north",
+            "90" : "east",
+            "180" : "south"
+        },
+        "east":
+        {
+            "-90" : "north",
+            "0" : "east",
+            "90" : "south",
+            "180" : "west"
+        },
+        "south":
+        {
+            "-90" : "east",
+            "0" : "south",
+            "90" : "west",
+            "180" : "north"
+        },
+        "west":
+        {
+            "-90" : "south",
+            "0" : "west",
+            "90" : "north",
+            "180" : "east"
+        }
+    }
+}

@@ -2,15 +2,15 @@
 setlocal EnableDelayedExpansion
 
 REM ============================================
-REM 1) FIND HOUDINI (19/20/21 only)
+REM 1) FIND HOUDINI (20/21/22 only)
 REM ============================================
 
 set HOUDINI_BASE=C:\Program Files\Side Effects Software
 
 set LATEST_DIR=
-for /d %%D in ("%HOUDINI_BASE%\Houdini 19.*") do set LATEST_DIR=%%D
 for /d %%D in ("%HOUDINI_BASE%\Houdini 20.*") do set LATEST_DIR=%%D
 for /d %%D in ("%HOUDINI_BASE%\Houdini 21.*") do set LATEST_DIR=%%D
+for /d %%D in ("%HOUDINI_BASE%\Houdini 22.*") do set LATEST_DIR=%%D
 
 if "%LATEST_DIR%"=="" (
     echo ERROR: No Houdini 19/20/21 installation found in:

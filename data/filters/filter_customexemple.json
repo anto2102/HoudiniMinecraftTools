@@ -1,6 +1,7 @@
 {
     "FilterName" : "Custom Filter Exemple",
     "Description": "Filter exemple : More block for landscaping",
+    "Version": "26_1 (This field is just for reference, it doesn't affect how the filter work)",
     "Blocks": [
         "minecraft:andesite",
         "minecraft:basalt",

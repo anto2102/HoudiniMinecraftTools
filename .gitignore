@@ -4,3 +4,4 @@
 /texturepacks/*
 !/texturepacks/README.md
 /schematics
+get-pip.py
